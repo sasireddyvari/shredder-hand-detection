@@ -2,11 +2,10 @@
 
 Custom hand-detection experiments for imagery near industrial shredder equipment, using TensorFlow, OpenCV and SSD-Lite.
 
-**Status:** Computer vision research prototype.
+## Implemented capabilities
 
-## Problem and approach
-
-Demonstrates object detection in a specific industrial setting rather than general image classification.
+- Developed a hand-detection pipeline using TensorFlow, OpenCV and SSD-Lite.
+- Included a trained graph and test-image inference workflow.
 
 ## Architecture / workflow
 
@@ -15,8 +14,6 @@ Camera image → preprocessing → trained detector → bounding boxes → visua
 ```
 
 ## Advantages and trade-offs
-
-Demonstrates object detection in a specific industrial setting rather than general image classification.
 
 Research prototype only. Not a certified safety system or a substitute for physical guards, interlocks or validated safety controls.
 
@@ -28,7 +25,7 @@ Research prototype only. Not a certified safety system or a substitute for physi
 
 Use an isolated environment with compatible TensorFlow and OpenCV versions. Review model paths and run detection on the provided test images.
 
-## Reference illustrations
+## Illustrations
 
 ![image](https://user-images.githubusercontent.com/48015531/109953541-335de780-7d06-11eb-9f72-d86d3001426b.png)
 
