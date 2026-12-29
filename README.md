@@ -5,15 +5,15 @@ Custom hand-detection experiments for imagery near industrial shredder equipment
 ## Implemented capabilities
 
 - Developed a hand-detection pipeline using TensorFlow, OpenCV and SSD-Lite.
-- Included a trained graph and test-image inference workflow.
+- Implemented test-image inference using the trained graph.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 Camera image → preprocessing → trained detector → bounding boxes → visual output
 ```
 
-## Advantages and trade-offs
+## Safety scope
 
 Research prototype only. Not a certified safety system or a substitute for physical guards, interlocks or validated safety controls.
 
