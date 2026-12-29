@@ -18,7 +18,7 @@ Camera image → preprocessing → trained detector → bounding boxes → visua
 
 Demonstrates object detection in a specific industrial setting rather than general image classification.
 
-Research prototype only. Not a certified safety system; never rely on it as a substitute for physical guards, interlocks or validated safety controls. Detection performance has not been independently reproduced.
+Research prototype only. Not a certified safety system or a substitute for physical guards, interlocks or validated safety controls.
 
 ## Repository structure
 
@@ -28,16 +28,8 @@ Research prototype only. Not a certified safety system; never rely on it as a su
 
 Use an isolated environment with compatible TensorFlow and OpenCV versions. Review model paths and run detection on the provided test images.
 
-## Testing and benchmarks
-
-Research prototype only. Not a certified safety system; never rely on it as a substitute for physical guards, interlocks or validated safety controls. Detection performance has not been independently reproduced.
-
 ## Reference illustrations
 
 ![image](https://user-images.githubusercontent.com/48015531/109953541-335de780-7d06-11eb-9f72-d86d3001426b.png)
 
 ![image](https://user-images.githubusercontent.com/48015531/109953719-715b0b80-7d06-11eb-8e02-9259dda2cc34.png)
-
-## License
-
-No explicit license file was identified in the repository root.
